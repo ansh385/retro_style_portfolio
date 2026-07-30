@@ -1,0 +1,12 @@
+{
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/admin/projects/route": "app/api/admin/projects/route.js",
+  "/api/admin/experience/route": "app/api/admin/experience/route.js",
+  "/api/admin/messages/route": "app/api/admin/messages/route.js",
+  "/api/admin/certificates/route": "app/api/admin/certificates/route.js",
+  "/api/admin/skills/route": "app/api/admin/skills/route.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/terminal/page": "app/terminal/page.js"
+}
